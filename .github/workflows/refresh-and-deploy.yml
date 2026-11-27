@@ -35,7 +35,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add web/data data/processed/stations.json data/processed/source_status.json data/processed/levels_history.csv data/processed/district_stats.json data/processed/analysis_metadata.json data/processed/priority.csv
+          git add web/data data/processed/stations.json data/processed/source_status.json data/processed/levels_history.csv data/processed/district_stats.json data/processed/analysis_metadata.json data/processed/priority.csv data/processed/weather.json
           if ! git diff --cached --quiet; then
             git commit -m "Refresh public JPS exposure snapshot [skip ci]"
             git push origin HEAD:main

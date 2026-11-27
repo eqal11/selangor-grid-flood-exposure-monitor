@@ -47,4 +47,4 @@ The backend is optional: FastAPI reads the same GeoPackage. The static site read
 
 `logs/pipeline.log` records request statuses and stage counts; `quality.json`, `static_metadata.json`, `source_status.json`, `analysis_metadata.json`, `manifest.json` and `docs/validation.json` record machine-readable results. CI uploads logs even if a job fails. Raw source provenance includes the real PBF checksum and dataset-specific boundary/population metadata.
 
-The supplied source check is evidence of local acquisition. The included workflow is a deployment configuration, not proof that scheduled production runs have already happened. GitHub activation was deferred by the owner; see [deployment.md](deployment.md).
+The local source checks and subsequent successful production refresh are recorded separately in [verification.md](verification.md) and [production.md](production.md). The public site is deployed through the included workflow; actual scheduled-run evidence is distinguished from its cron configuration. See [deployment.md](deployment.md) for setup and maintenance.

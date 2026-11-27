@@ -1,6 +1,6 @@
 # Verification record
 
-Verified locally on **27 November 2026**, Windows, Python 3.12 and QGIS 3.44.15. No production deployment or successful GitHub scheduled run is claimed; repository setup was deferred by the owner.
+Verified locally on **27 November 2026**, Windows, Python 3.12 and QGIS 3.44.15. The initial checks below were local. GitHub publishing subsequently resumed after account connection; production evidence is recorded in [production.md](production.md).
 
 ## Pipeline and actual data
 
@@ -29,7 +29,7 @@ Verified locally on **27 November 2026**, Windows, Python 3.12 and QGIS 3.44.15.
 
 `python -m pytest -q`: **7 passed**. Tests cover multi-voltage parsing and unknowns; invalid-geometry repair and duplicate removal; exact threshold boundaries and inconsistent thresholds; stale/offline/future exclusion; internal station-ID joins and missing coordinates; terrain score monotonicity/bounds; and retaining a last-good observation/timestamp during a simulated source outage. Synthetic fixtures exist only inside unit tests; no fixture is used in the deliverable data.
 
-All three application JavaScript files passed `node --check`. The workflow YAML parsed successfully, including the 07/37 UTC cron and deployment dependency. It has not run on GitHub or Ubuntu in this session.
+All three application JavaScript files passed `node --check`. The workflow YAML parsed successfully, including the 07/37 UTC cron and deployment dependency. A subsequent production workflow installed these dependencies and passed all seven tests on Ubuntu; see production.md.
 
 ## Browser checks with the actual exported dataset
 
@@ -61,7 +61,7 @@ The four FastAPI route functions were exercised against the real GeoPackage: ass
 
 ## Verification limits
 
-- Public deployment and unattended scheduling remain inactive until the owner completes GitHub setup. A YAML file is not proof of a live scheduled service.
+- Production deployment subsequently succeeded. Scheduled operation is verified separately in production.md; a YAML file alone is not treated as proof.
 - National fallback extraction remains unavailable under the checked robots/schema conditions. Last-good retention is the working outage path.
 - The index is heuristic; no flood-extent, depth, outage or statistical validation is claimed. The archived basin CSV is context only.
 - JPS public access does not establish an open-data licence. This unresolved reuse qualification is visible in the documentation and UI.

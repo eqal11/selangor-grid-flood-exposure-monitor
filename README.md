@@ -2,9 +2,9 @@
 
 A real-data Web GIS portfolio for a junior developer role at a power utility: Python acquisition and spatial cleaning, metric terrain analysis, a Leaflet dashboard, a six-step story map, QGIS, an optional FastAPI backend and a GitHub Actions refresh pipeline.
 
-**Deployment status:** local build verified. GitHub publishing resumed on 27 November 2026 after the account connection became available. Production deployment and the first workflow run are being verified; a successful live deployment is not yet claimed.
+**Live:** [Open the monitor](https://eqal11.github.io/selangor-grid-flood-exposure-monitor/) · [Source repository](https://github.com/eqal11/selangor-grid-flood-exposure-monitor) · [Refresh workflow](https://github.com/eqal11/selangor-grid-flood-exposure-monitor/actions/workflows/refresh-and-deploy.yml). The first production run fetched real JPS readings, committed updated JSON/history and successfully deployed GitHub Pages on 27 November 2026. The 30-minute schedule is configured; scheduled-run evidence is recorded below once observed.
 
-**Live link placeholder:** `https://eqal11.github.io/selangor-grid-flood-exposure-monitor/` — replace only after deployment succeeds. [Exact deployment steps](docs/deployment.md).
+[Deployment and maintenance steps](docs/deployment.md).
 
 ![Dashboard with the actual dataset](docs/dashboard.jpg)
 
@@ -148,7 +148,7 @@ tests/             cleaning, thresholds, freshness, scoring and outage tests
 
 OSM is incomplete and 91% of initial substations have missing/invalid voltage. Copernicus is a surface model, and 100 m cells smooth local relief. Waterway mapping is incomplete. A proximity radius does not establish hydrological connection. The index omits rainfall-runoff, drainage, tides, embankments, local defences, asset platform heights and electrical connectivity. River source availability, future-dated observations and stale values affect coverage. Station status is ordinal, not a flood probability. A normal gauge or a low score does not establish safety.
 
-The delivered local data are real observations from the build session. They will age until the pipeline is run again. GitHub Actions and a public URL become live only after the deployment steps are completed.
+The public site serves actual JPS observations collected by GitHub Actions. The delivered local snapshot will age until it is refreshed or synchronized again. Source failures and stale observations remain visible rather than being replaced with fictional data. See docs/production.md for deployment evidence.
 
 Code is MIT-licensed; input data and derived databases retain the source obligations above. Third-party JavaScript licences are included in `web/vendor/`.
 

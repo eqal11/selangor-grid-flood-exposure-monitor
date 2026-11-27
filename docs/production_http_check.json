@@ -1,0 +1,102 @@
+[
+  {
+    "path": "index.html",
+    "status": 200,
+    "bytes": 7696
+  },
+  {
+    "path": "story.html",
+    "status": 200,
+    "bytes": 5358
+  },
+  {
+    "path": "about.html",
+    "status": 200,
+    "bytes": 7142
+  },
+  {
+    "path": "data/source_status.json",
+    "status": 200,
+    "bytes": 273,
+    "data": {
+      "state": "ok",
+      "last_attempt": "2026-11-27T10:31:53.081450+00:00",
+      "last_success": "2026-11-27T10:31:53.081450+00:00",
+      "latest_observation": "2026-11-27T10:45:00+00:00",
+      "fresh_stations": 136,
+      "total_records": 198,
+      "unlocated": 31,
+      "source": "JPS Selangor",
+      "error": null,
+      "seed_run": false
+    }
+  },
+  {
+    "path": "data/analysis_metadata.json",
+    "status": 200,
+    "bytes": 164,
+    "data": {
+      "generated_at": "2026-11-27T10:32:06.224084+00:00",
+      "radius_km": 5,
+      "substations": 1454,
+      "verified": 1320,
+      "high": 151,
+      "unverified": 134,
+      "fresh_stations": 136,
+      "stations": 167
+    }
+  },
+  {
+    "path": "data/manifest.json",
+    "status": 200,
+    "bytes": 1026,
+    "data": {
+      "exported_at": "2026-11-27T10:32:09.202931+00:00",
+      "web_bytes": 4805045,
+      "files": {
+        "static_metadata.json": 196,
+        "priority.json": 69292,
+        "weather.json": 9579,
+        "app_config.json": 183,
+        "quality.json": 339,
+        "overlay.json": 110,
+        "districts.geojson": 50473,
+        "history.json": 65812,
+        "analysis_metadata.json": 164,
+        "lines.geojson": 238541,
+        "priority.csv": 347823,
+        "towers.geojson": 1579204,
+        "district_stats.json": 1529,
+        "historical_context.json": 1550,
+        "source_status.json": 273,
+        "stations.geojson": 92766,
+        "susceptibility.png": 121905,
+        "manifest.json": 1025,
+        "rivers.geojson": 1111114,
+        "substations.geojson": 1113167
+      },
+      "analysis": {
+        "generated_at": "2026-11-27T10:32:06.224084+00:00",
+        "radius_km": 5,
+        "substations": 1454,
+        "verified": 1320,
+        "high": 151,
+        "unverified": 134,
+        "fresh_stations": 136,
+        "stations": 167
+      },
+      "source": {
+        "state": "ok",
+        "last_attempt": "2026-11-27T10:31:53.081450+00:00",
+        "last_success": "2026-11-27T10:31:53.081450+00:00",
+        "latest_observation": "2026-11-27T10:45:00+00:00",
+        "fresh_stations": 136,
+        "total_records": 198,
+        "unlocated": 31,
+        "source": "JPS Selangor",
+        "error": null,
+        "seed_run": false
+      }
+    }
+  }
+]

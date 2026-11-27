@@ -1,6 +1,6 @@
 # Activate the live project on free GitHub Pages
 
-GitHub publishing resumed on 27 November 2026 after the owner connected the eqal11 account. The steps below document the complete setup and remain useful for reproducing deployment. The live outcome and evidence are recorded separately once verified.
+GitHub publishing resumed on 27 November 2026 after the owner connected the eqal11 account. The site is now [live on GitHub Pages](https://eqal11.github.io/selangor-grid-flood-exposure-monitor/); the verified outcome is recorded in [production.md](production.md). The steps below document the complete setup and remain useful for reproducing deployment.
 
 ## GitHub Pages: complete path
 
@@ -20,7 +20,7 @@ GitHub publishing resumed on 27 November 2026 after the owner connected the eqal
 3. In repository **Settings → Actions → General**, allow the workflow’s actions. Under Workflow permissions, select **Read and write permissions** if the repository/organisation defaults prevent the refresh job from pushing. The workflow explicitly requests `contents: write` only for its refresh job. Branch protection must permit this bot push; if a repository policy disallows it, use a dedicated data branch and adjust checkout/push together rather than disabling protections indiscriminately.
 4. In **Settings → Pages → Build and deployment → Source**, select **GitHub Actions**. Do not select `/docs`: the site entry point is in `web/`, and the workflow uploads that folder as a Pages artifact.
 5. In **Actions**, choose **Refresh JPS and publish GIS dashboard → Run workflow → main**. The workflow installs pinned dependencies, runs the tests, fetches real observations, analyses/exposes, exports, commits complete JSON/history to `main`, uploads GIS artifacts, and deploys the Pages artifact.
-6. Wait for both `refresh` and `deploy` to finish successfully. In **Settings → Pages**, open **Visit site**. The expected project URL is `https://YOUR-USERNAME.github.io/selangor-grid-flood-exposure-monitor/`; use the actual returned URL and replace the placeholder in README only now.
+6. Wait for both `refresh` and `deploy` to finish successfully. In **Settings → Pages**, open **Visit site**. The project URL follows `https://YOUR-USERNAME.github.io/selangor-grid-flood-exposure-monitor/`; record the actual verified URL in README.
 7. Confirm the deployed monitor’s fetched and observation timestamps, status badge, a real station popup, a CSV download, story page and mobile layout. Check the next two scheduled runs in Actions and verify that history gains **new source timestamps**, not repeated copies of a measurement. Download `qgis-latest-data` to inspect the new GeoPackage if desired.
 
 The cron expression is `7,37 * * * *` in UTC, a 30-minute target away from the busiest top-of-hour window. Scheduled workflows run only on the default branch and can be delayed or dropped under load; public-repository schedules can be disabled after 60 days without repository activity. Review Actions status periodically and re-enable when required. [Schedule documentation](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule).
