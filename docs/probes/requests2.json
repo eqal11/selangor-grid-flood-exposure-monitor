@@ -1,0 +1,79 @@
+[
+  {
+    "id": "sel_map",
+    "url": "https://infobanjirjps.selangor.gov.my/jpsFunction/map1.js",
+    "status": 200,
+    "bytes": 44217
+  },
+  {
+    "id": "sel_content",
+    "url": "https://infobanjirjps.selangor.gov.my/jpsFunction/webContent.js",
+    "status": 200,
+    "bytes": 10894
+  },
+  {
+    "id": "sel_data",
+    "url": "https://infobanjirjps.selangor.gov.my/water-level-data.html?districtId=6&lang=en",
+    "status": 200,
+    "bytes": 57088
+  },
+  {
+    "id": "nat_data",
+    "url": "https://publicinfobanjir.water.gov.my/aras-air/data-paras-air/?state=SEL&lang=en",
+    "status": 200,
+    "bytes": 91148
+  },
+  {
+    "id": "archive",
+    "url": "https://archive.data.gov.my/data/api/3/action/package_search?q=banjir&rows=100",
+    "status": 200,
+    "bytes": 110588
+  },
+  {
+    "id": "gb1",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/MYS/ADM1/",
+    "status": 200,
+    "bytes": 2073
+  },
+  {
+    "id": "cop_readme",
+    "url": "https://copernicus-dem-30m.s3.amazonaws.com/readme.html",
+    "status": 200,
+    "bytes": 8536
+  },
+  {
+    "id": "cop_tile",
+    "url": "https://copernicus-dem-30m.s3.amazonaws.com/?prefix=Copernicus_DSM_COG_10_N03_00_E101_00_DEM&max-keys=2",
+    "status": 200,
+    "bytes": 857
+  },
+  {
+    "id": "wp_catalog",
+    "url": "https://api.worldpop.org/v3/catalog",
+    "status": 200,
+    "bytes": 5794
+  },
+  {
+    "id": "osm_license",
+    "url": "https://www.openstreetmap.org/copyright",
+    "status": 200,
+    "bytes": 21314
+  },
+  {
+    "id": "api_docs",
+    "url": "https://developer.data.gov.my/realtime-api/flood-warning",
+    "status": 404,
+    "bytes": 5316
+  },
+  {
+    "id": "osm_counts",
+    "url": "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A60%5D%3Barea%5B%22ISO3166-2%22%3D%22MY-10%22%5D%5Badmin_level%3D4%5D-%3E.a%3B%28nwr%5Bpower%3Dsubstation%5D%28area.a%29%3Bway%5Bpower%3Dline%5D%28area.a%29%3Bway%5Bpower%3Dminor_line%5D%28area.a%29%3Bnode%5Bpower%3Dtower%5D%28area.a%29%3B%29%3Bout+count%3B",
+    "status": 502,
+    "bytes": 534
+  },
+  {
+    "id": "osm_districts",
+    "url": "https://overpass-api.de/api/interpreter",
+    "error": "HTTPSConnectionPool(host='overpass-api.de', port=443): Read timed out. (read timeout=40)"
+  }
+]

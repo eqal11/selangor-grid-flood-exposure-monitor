@@ -1,0 +1,37 @@
+[
+  {
+    "id": "config",
+    "url": "https://infobanjirjps.selangor.gov.my/data/config.json",
+    "status": 200,
+    "bytes": 484
+  },
+  {
+    "id": "nat_terms",
+    "url": "https://publicinfobanjir.water.gov.my/penafian/?lang=en",
+    "status": 200,
+    "bytes": 75500
+  },
+  {
+    "id": "archive_csv",
+    "url": "https://archive.data.gov.my/data/dataset/2852abee-4440-4c98-ba14-105d5388065f/resource/16ba6d68-d8af-44b4-931a-6a778d7e47a2/download/rekod-banjir-2000-hingga-2010.csv",
+    "status": 200,
+    "bytes": 87284
+  },
+  {
+    "id": "wp_mys",
+    "url": "https://api.worldpop.org/v3/countries/MYS",
+    "status": 422,
+    "bytes": 304
+  },
+  {
+    "id": "cop_license",
+    "url": "https://copernicus-dem-30m.s3.amazonaws.com/license.txt",
+    "status": 404,
+    "bytes": 302
+  },
+  {
+    "id": "counts_fallback",
+    "url": "https://overpass.kumi.systems/api/interpreter",
+    "error": "HTTPSConnectionPool(host='overpass.kumi.systems', port=443): Read timed out. (read timeout=110)"
+  }
+]

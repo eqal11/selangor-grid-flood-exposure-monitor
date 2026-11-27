@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://overpass-api.de/api/interpreter",
+    "error": "HTTPSConnectionPool(host='overpass-api.de', port=443): Read timed out. (read timeout=15)"
+  },
+  {
+    "url": "https://overpass.private.coffee/api/interpreter",
+    "error": "HTTPSConnectionPool(host='overpass.private.coffee', port=443): Read timed out. (read timeout=15)"
+  },
+  {
+    "url": "https://overpass.kumi.systems/api/interpreter",
+    "error": "HTTPSConnectionPool(host='overpass.kumi.systems', port=443): Read timed out. (read timeout=15)"
+  }
+]

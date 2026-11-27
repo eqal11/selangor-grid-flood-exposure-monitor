@@ -1,0 +1,9 @@
+[
+  {
+    "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N03_00_E101_00_DEM/Copernicus_DSM_COG_10_N03_00_E101_00_DEM.tif",
+    "status": 206,
+    "bytes": 16384,
+    "content_range": "bytes 0-16383/44187222",
+    "magic": "49492a00"
+  }
+]

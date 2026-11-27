@@ -1,0 +1,38 @@
+2026-11-27 17:49:35,934 INFO Using verified real OSM seed; --refresh retries Overpass, --extract refreshes Geofabrik
+2026-11-27 17:49:38,839 INFO Created 1 records
+2026-11-27 17:49:38,860 INFO Created 9 records
+2026-11-27 17:49:38,900 INFO Created 1,454 records
+2026-11-27 17:49:38,951 INFO Created 1,301 records
+2026-11-27 17:49:38,986 INFO Created 512 records
+2026-11-27 17:49:39,057 INFO Created 5,474 records
+2026-11-27 17:49:39,133 INFO Created 4,217 records
+2026-11-27 17:49:39,164 INFO Cleaning report: {'raw': 7440, 'invalid_fixed': 0, 'identity_duplicates_removed': 0, 'exact_geometry_duplicates_removed': 0, 'clean': 7440, 'outside_removed': 0, 'substations': 1454, 'lines': 512, 'towers': 5474, 'rivers': 4217, 'source': 'geofabrik', 'unassigned_substations': 6, 'missing_substation_name': 1033, 'missing_substation_voltage': 1327, 'missing_substation_operator': 704}
+2026-11-27 17:49:47,836 INFO Created 3 records
+2026-11-27 17:49:48,256 INFO Created 1,454 records
+2026-11-27 17:49:48,777 INFO Created 512 records
+2026-11-27 17:49:48,851 INFO Created 9 records
+2026-11-27 17:49:48,878 INFO Static terrain {'generated_at': '2026-11-27T09:49:48.867907+00:00', 'resolution_m': 100, 'valid_cells': 793904, 'uncovered_land_cells': 0, 'coverage_pct': np.float64(100.0), 'class_cells': {'Low': 137674, 'Medium': 349261, 'High': 306969}}
+2026-11-27 17:49:49,190 INFO GET primary robots HTTP 404
+2026-11-27 17:49:52,371 INFO GET https://infobanjirjps.selangor.gov.my/JPSAPI/api/StationRiverLevels HTTP 200
+2026-11-27 17:49:55,319 INFO GET https://infobanjirjps.selangor.gov.my/JPSAPI/api/StationRiverLevels/GetWLStationData/-1 HTTP 200
+2026-11-27 17:49:55,336 INFO River status {'state': 'ok', 'last_attempt': '2026-11-27T09:49:48.914060+00:00', 'last_success': '2026-11-27T09:49:48.914060+00:00', 'latest_observation': '2026-11-27T10:00:00+00:00', 'fresh_stations': 131, 'total_records': 198, 'unlocated': 31, 'source': 'JPS Selangor', 'error': None, 'seed_run': False}
+2026-11-27 17:49:58,746 INFO GET https://api.data.gov.my/weather/warning/ HTTP 200
+2026-11-27 17:50:01,391 INFO Created 1,454 records
+2026-11-27 17:50:01,413 INFO Created 167 records
+2026-11-27 17:50:01,438 INFO Created 9 records
+2026-11-27 17:50:01,462 INFO Exposure: {'generated_at': '2026-11-27T09:49:58.748426+00:00', 'radius_km': 5, 'substations': 1454, 'verified': 1316, 'high': 53, 'unverified': 138, 'fresh_stations': 131, 'stations': 167}
+2026-11-27 17:50:01,523 INFO Created 1,454 records
+2026-11-27 17:50:01,643 INFO Created 167 records
+2026-11-27 17:50:01,690 INFO Created 9 records
+2026-11-27 17:50:01,753 INFO Created 512 records
+2026-11-27 17:50:01,871 INFO Created 3 records
+2026-11-27 17:50:01,917 INFO Created 1 records
+2026-11-27 17:50:01,972 INFO Created 1,301 records
+2026-11-27 17:50:02,058 INFO Created 5,474 records
+2026-11-27 17:50:02,268 INFO Created 4,217 records
+2026-11-27 17:50:02,590 INFO Created 1,454 records
+2026-11-27 17:50:02,883 INFO Web export 4.78 MB
+2026-11-27 17:50:02,885 INFO Pipeline completed successfully
+2026-11-27 17:50:04,013 INFO Validation {'validated_at': '2026-11-27T09:50:03.999430+00:00', 'substations': 1454, 'districts': 9, 'layers': 9, 'history_rows': 350, 'web_mb': 4.776, 'result': 'passed'}
+2026-11-27 17:59:00,986 INFO Validation {'validated_at': '2026-11-27T09:59:00.943857+00:00', 'substations': 1454, 'districts': 9, 'layers': 9, 'history_rows': 350, 'web_mb': 4.776, 'result': 'passed'}
+2026-11-27 18:01:16,428 INFO Validation {'validated_at': '2026-11-27T10:01:16.395381+00:00', 'substations': 1454, 'districts': 9, 'layers': 9, 'history_rows': 350, 'web_mb': 4.776, 'result': 'passed'}

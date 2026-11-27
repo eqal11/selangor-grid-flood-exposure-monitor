@@ -1,0 +1,30 @@
+[
+  {
+    "id": "jps_readings",
+    "url": "https://infobanjirjps.selangor.gov.my/JPSAPI/api/StationRiverLevels/GetWLStationData/-1",
+    "status": 200,
+    "bytes": 81298
+  },
+  {
+    "id": "wp_files",
+    "url": "https://api.worldpop.org/v3/countries/MYS/files?year=2025",
+    "status": 200,
+    "bytes": 16243
+  },
+  {
+    "id": "cop_metadata",
+    "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N03_00_E101_00_DEM/Copernicus_DSM_COG_10_N03_00_E101_00_DEM.json",
+    "status": 404,
+    "bytes": 377
+  },
+  {
+    "id": "cop_licensing",
+    "url": "https://spacedata.copernicus.eu/collections/copernicus-digital-elevation-model",
+    "error": "HTTPSConnectionPool(host='spacedata.copernicus.eu', port=443): Max retries exceeded with url: /collections/copernicus-digital-elevation-model (Caused by ConnectTimeoutError(<HTTPSConnection(host='spacedata.copernicus.eu', port=443) at 0x1720529ae70>, 'Connection to spacedata.copernicus.eu timed out. (connect timeout=15)'))"
+  },
+  {
+    "id": "counts_coffee",
+    "url": "https://overpass.private.coffee/api/interpreter",
+    "error": "HTTPSConnectionPool(host='overpass.private.coffee', port=443): Read timed out. (read timeout=100)"
+  }
+]

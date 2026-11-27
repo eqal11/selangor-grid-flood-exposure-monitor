@@ -1,0 +1,27 @@
+[
+  {
+    "endpoint": "/assets?kind=substations&district=Klang&limit=3",
+    "status": 200,
+    "count": 3
+  },
+  {
+    "endpoint": "/stats/district",
+    "status": 200,
+    "count": 10
+  },
+  {
+    "endpoint": "/priority?limit=20",
+    "status": 200,
+    "count": 20
+  },
+  {
+    "endpoint": "/nearby?lat=3.048146&lon=101.444989&radius_km=5",
+    "status": 200,
+    "count": 19
+  },
+  {
+    "endpoint": "/nearby?lat=3&lon=101.5&radius_km=51",
+    "status": 422,
+    "count": null
+  }
+]

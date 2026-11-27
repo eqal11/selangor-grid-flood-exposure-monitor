@@ -1,0 +1,11 @@
+{
+  "asset_counts": {
+    "substation": 1454,
+    "tower": 5474,
+    "line": 498,
+    "minor_line": 14
+  },
+  "rivers": 4224,
+  "geometry_errors": 0,
+  "count_rule": "substations representative point within Selangor ADM1; lines intersect; towers within; unique OSM element identities, before cleaning"
+}

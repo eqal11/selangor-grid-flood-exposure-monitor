@@ -1,0 +1,72 @@
+name: Refresh JPS and publish GIS dashboard
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore: ['docs/**', 'README.md', 'qgis/**']
+permissions:
+  contents: read
+concurrency:
+  group: grid-flood-production
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+      - name: Fetch real readings, analyse and export
+        run: python -m pipeline.run
+        env:
+          GIS_USER_AGENT: SelangorGridFloodExposureMonitor/1.0 (public GIS portfolio; GitHub Actions 30-minute refresh)
+      - name: Commit complete data snapshot to main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add web/data data/processed/stations.json data/processed/source_status.json data/processed/levels_history.csv data/processed/district_stats.json data/processed/analysis_metadata.json data/processed/priority.csv
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh public JPS exposure snapshot [skip ci]"
+            git push origin HEAD:main
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: qgis-latest-data
+          path: |
+            data/processed/selangor_grid.gpkg
+            data/processed/substations_shapefile.zip
+            qgis/selangor_grid.qgz
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pipeline-logs
+          path: logs/pipeline.log
+          retention-days: 7
+        if: always()
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web
+  deploy:
+    needs: refresh
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v5
+      - uses: actions/deploy-pages@v4
+        id: deployment

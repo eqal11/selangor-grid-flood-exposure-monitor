@@ -1,0 +1,1 @@
+{"station_radius_km":5,"max_observation_age_minutes":120,"static_weights":{"elevation":0.45,"slope":0.2,"river_distance":0.35},"exposure_static_weight":0.7,"exposure_live_weight":0.3}
